@@ -40,9 +40,9 @@ const RUBROS = ['💈 Barberías', '💆 Spas', '☕ Cafés', '🏋️ Gimnasios
     <section class="relative overflow-hidden">
       <!-- aurora cálida y tenue: naranja, ámbar, rosa -->
       <div class="pointer-events-none absolute inset-0" aria-hidden="true">
-        <span class="blob blob-1" style="--g:#fb923c;opacity:.28"></span>
-        <span class="blob blob-2" style="--g:#fbbf24;opacity:.22"></span>
-        <span class="blob blob-3" style="--g:#fb7185;opacity:.18"></span>
+        <span class="blob blob-1" style="--g:#f26a4b;opacity:.24"></span>
+        <span class="blob blob-2" style="--g:#f6b544;opacity:.22"></span>
+        <span class="blob blob-3" style="--g:#7156d9;opacity:.14"></span>
         <div class="dotgrid absolute inset-0"></div>
       </div>
 
@@ -52,7 +52,7 @@ const RUBROS = ['💈 Barberías', '💆 Spas', '☕ Cafés', '🏋️ Gimnasios
         <div class="text-center lg:text-left">
           <h1 class="reveal text-[2.75rem] font-extrabold leading-[0.98] tracking-[-0.045em] text-balance sm:text-6xl lg:text-[4.9rem] lg:leading-[0.94]">
             Tu negocio vendiendo
-            <span class="relative inline-block whitespace-nowrap text-primary">
+            <span class="relative inline-block whitespace-nowrap text-coral-ink">
               gift cards
               <svg class="subrayado absolute -bottom-2.5 left-0 w-full sm:-bottom-3" height="14"
                    viewBox="0 0 200 14" preserveAspectRatio="none" fill="none" aria-hidden="true">
@@ -66,7 +66,7 @@ const RUBROS = ['💈 Barberías', '💆 Spas', '☕ Cafés', '🏋️ Gimnasios
           <p class="reveal reveal-2 mx-auto mt-6 max-w-xl text-base text-base-content/70 sm:text-lg lg:mx-0">
             Te armamos una página con tu marca y un link propio. Tus clientes compran y regalan;
             tú cobras por adelantado.
-            <strong class="font-bold text-[#c2410c]">Tu página puede estar lista hoy mismo.</strong>
+            <strong class="font-bold text-coral-ink">Tu página puede estar lista hoy mismo.</strong>
           </p>
 
           <!-- botones solo en escritorio: en móvil el CTA vive en la barra fija -->
@@ -153,7 +153,7 @@ const RUBROS = ['💈 Barberías', '💆 Spas', '☕ Cafés', '🏋️ Gimnasios
     <!-- ── cómo funciona ───────────────────────────────────── -->
     <section id="como-funciona" class="mx-auto max-w-6xl scroll-mt-20 px-4 pb-20 pt-12 sm:px-6 lg:pb-28 lg:pt-16">
       <div reveal class="mx-auto max-w-2xl text-center">
-        <p class="text-sm font-semibold text-[#c2410c]">Cómo funciona</p>
+        <p class="text-sm font-semibold text-coral-ink">Cómo funciona</p>
         <h2 class="mt-2 text-4xl font-extrabold tracking-[-0.04em] text-balance sm:text-5xl">De cero a vender en tres pasos</h2>
       </div>
 
@@ -249,7 +249,7 @@ const RUBROS = ['💈 Barberías', '💆 Spas', '☕ Cafés', '🏋️ Gimnasios
       <div class="pointer-events-none absolute left-1/2 top-1/2 size-[36rem] -translate-x-1/2 -translate-y-1/2 glow" style="--g: color-mix(in oklab, var(--color-primary) 15%, transparent)" aria-hidden="true"></div>
       <div reveal class="relative mx-auto max-w-3xl px-4 py-24 text-center sm:px-6">
         <h2 class="text-4xl font-extrabold tracking-[-0.04em] text-balance sm:text-6xl">
-          ¿Arrancamos? <span class="text-primary">Son diez minutos.</span>
+          ¿Arrancamos? <span class="text-coral-ink">Son diez minutos.</span>
         </h2>
         <p class="mx-auto mt-4 max-w-xl text-lg text-base-content/65">
           Tu marca, tus montos y listo. Después compartes el link y empiezas a vender.

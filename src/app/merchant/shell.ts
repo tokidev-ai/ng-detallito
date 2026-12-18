@@ -132,7 +132,7 @@ const TABS: Tab[] = [
     <nav class="fixed inset-x-0 bottom-0 z-40 flex h-[4.5rem] items-stretch border-t border-base-300 bg-base-100/95 pb-[env(safe-area-inset-bottom)] md:hidden">
       @for (t of tabs().slice(0, 3); track t.path) {
         <a class="flex flex-1 flex-col items-center justify-center gap-1 text-xs text-base-content/55"
-           [routerLink]="t.path" routerLinkActive="!text-[#c2410c] font-semibold">
+           [routerLink]="t.path" routerLinkActive="!text-coral-ink font-semibold">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" class="size-6">
             <path [attr.d]="t.icon" stroke-linecap="round" stroke-linejoin="round"/>
           </svg>

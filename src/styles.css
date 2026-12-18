@@ -2,10 +2,9 @@
 @plugin "daisyui" { themes: gkb --default; }
 
 /* ─────────────────────────────────────────────────────────────
-   Tema claro, en la línea de shadcn: escala de grises zinc,
-   superficies blancas, bordes finos y un solo color de marca.
-   Naranja es lo ÚNICO que llama la atención — todo lo demás es
-   neutro, y por eso funciona.
+   Paleta Gifka (manual de marca 2026): crema de fondo, azul marino
+   para el texto, coral como único color que llama a tocar.
+   Ámbar y violeta quedan para acentos chicos (ver ESTILO.md).
    ───────────────────────────────────────────────────────────── */
 @plugin "daisyui/theme" {
   name: "gkb";
@@ -13,18 +12,18 @@
   color-scheme: light;
 
   --color-base-100: #ffffff;   /* tarjetas, inputs, barras */
-  --color-base-200: #fafafa;   /* fondo de página (zinc-50) */
-  --color-base-300: #e4e4e7;   /* bordes y separadores (zinc-200) */
-  --color-base-content: #09090b;
+  --color-base-200: #fff9f5;   /* fondo de página: crema */
+  --color-base-300: #ece3dd;   /* bordes y separadores, crema más oscuro */
+  --color-base-content: #252044; /* azul marino */
 
-  --color-primary: #ea580c;    /* orange-600 */
-  --color-primary-content: #ffffff;
-  --color-secondary: #f4f4f5;  /* zinc-100: el botón "secundario" de shadcn */
-  --color-secondary-content: #18181b;
-  --color-accent: #fff7ed;     /* orange-50, para fondos teñidos */
-  --color-accent-content: #9a3412;
-  --color-neutral: #18181b;
-  --color-neutral-content: #fafafa;
+  --color-primary: #f26a4b;    /* coral */
+  --color-primary-content: #252044; /* marino sobre coral: 5,07:1 (blanco da 3,03 ✗) */
+  --color-secondary: #f5ede8;  /* el botón "secundario", crema tostado */
+  --color-secondary-content: #252044;
+  --color-accent: #ffefe9;     /* coral muy claro, para fondos teñidos */
+  --color-accent-content: #a63d25;
+  --color-neutral: #252044;    /* bloques oscuros: azul marino */
+  --color-neutral-content: #fff9f5;
 
   --color-info: #0369a1;
   --color-info-content: #ffffff;
@@ -44,7 +43,11 @@
 }
 
 @theme {
-  --color-muted: #71717a;      /* zinc-500: el texto secundario de shadcn */
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-muted: #6b6880;      /* texto secundario: marino desaturado */
+  --color-coral-ink: #c24a2e;  /* coral para TEXTO: 4,67:1 sobre crema (el coral pleno da 2,9 ✗) */
+  --color-amber: #f6b544;
+  --color-violet: #7156d9;
 }
 
 html { -webkit-text-size-adjust: 100%; }
@@ -55,8 +58,7 @@ body {
      dirección) se parte en vez de empujar la página de costado. Las celdas y filas flex
      que no deben crecer usan además `truncate` o `wrap-anywhere`. */
   overflow-wrap: break-word;
-  font-feature-settings: "cv11", "ss01";
-}
+  }
 
 /* Anillo de foco como el de shadcn: un halo, no un borde grueso. */
 :where(a, button, input, textarea, select, summary, [tabindex]):focus-visible {
@@ -243,8 +245,8 @@ body {
 /* bento: la tarjeta que cambia de color como si el dueño eligiera su marca */
 .swatch-cycle { animation: swatch-cycle 8s steps(1) infinite; }
 @keyframes swatch-cycle {
-  0% { background-color: #ea580c; } 20% { background-color: #0f766e; } 40% { background-color: #be123c; }
-  60% { background-color: #4338ca; } 80% { background-color: #a16207; }
+  0% { background-color: #f26a4b; } 20% { background-color: #0f766e; } 40% { background-color: #be123c; }
+  60% { background-color: #7156d9; } 80% { background-color: #a16207; }
 }
 
 /* bento: línea de escaneo sobre el QR */
@@ -292,12 +294,12 @@ body {
 }
 
 /* ── panel ──────────────────────────────────────────────────────────────────
-   Ítems de la barra lateral: el activo en naranja suave, texto orange-700 (5:1). */
+   Ítems de la barra lateral: el activo en coral suave, texto coral-ink (4,7:1). */
 .nav-item {
   @apply flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-medium text-base-content/65 transition;
 }
 .nav-item:hover { @apply bg-base-200 text-base-content; }
-.nav-item.nav-active { @apply bg-primary/10 text-[#c2410c]; }
+.nav-item.nav-active { @apply bg-primary/10 text-coral-ink; }
 
 /* panel lateral (ficha de comercio del superadmin): entra desde la derecha */
 .drawer-in { animation: drawer-in .35s cubic-bezier(.22,.8,.3,1) backwards; }

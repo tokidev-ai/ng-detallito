@@ -143,7 +143,7 @@ const PAD = 6;
                           (click)="section.set('ventas')">
                     <p class="text-sm text-base-content/55">Les debemos a los negocios</p>
                     <p class="mt-3 text-3xl font-extrabold tracking-[-0.03em] tabular-nums">{{ month().net | bs:2 }}</p>
-                    <p class="mt-1 text-xs font-semibold text-[#c2410c] group-hover:underline">Ver a quién y cuánto →</p>
+                    <p class="mt-1 text-xs font-semibold text-coral-ink group-hover:underline">Ver a quién y cuánto →</p>
                   </button>
                 </div>
 
@@ -174,7 +174,7 @@ const PAD = 6;
                              [style.left.%]="pts()[hovered()].x">
                           <p class="font-semibold first-letter:uppercase">{{ monthLabel(months6[hovered()]) }}</p>
                           <p class="mt-1 flex justify-between"><span class="text-base-content/55">Vendido</span><span class="font-semibold tabular-nums">{{ pts()[hovered()].t.gross | bs }}</span></p>
-                          <p class="flex justify-between"><span class="text-base-content/55">Comisión</span><span class="font-semibold tabular-nums text-[#c2410c]">{{ pts()[hovered()].t.fee | bs:2 }}</span></p>
+                          <p class="flex justify-between"><span class="text-base-content/55">Comisión</span><span class="font-semibold tabular-nums text-coral-ink">{{ pts()[hovered()].t.fee | bs:2 }}</span></p>
                           <p class="flex justify-between"><span class="text-base-content/55">Gift cards</span><span class="font-semibold tabular-nums">{{ pts()[hovered()].t.count }}</span></p>
                         </div>
                       }
@@ -291,7 +291,7 @@ const PAD = 6;
                           {{ pct(r.rate) }}
                           @if (r.t.commissionRate === undefined) { <span class="text-xs text-base-content/40">(def.)</span> }
                         </td>
-                        <td class="text-right font-semibold tabular-nums text-[#c2410c]">{{ r.month.fee | bs:2 }}</td>
+                        <td class="text-right font-semibold tabular-nums text-coral-ink">{{ r.month.fee | bs:2 }}</td>
                         <td class="text-right tabular-nums text-base-content/65">{{ r.debt | bs }}</td>
                         <td class="text-right">
                           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="inline size-4 text-base-content/30"><path d="M9 6l6 6-6 6" stroke-linecap="round" stroke-linejoin="round"/></svg>
@@ -317,7 +317,7 @@ const PAD = 6;
                       </div>
                       <div class="mt-3 grid grid-cols-2 gap-2 text-sm">
                         <div class="rounded-xl bg-base-200 p-2.5"><p class="text-xs text-base-content/50">Vendido mes</p><p class="font-bold tabular-nums">{{ r.month.gross | bs }}</p></div>
-                        <div class="rounded-xl bg-base-200 p-2.5"><p class="text-xs text-base-content/50">Nos toca</p><p class="font-bold tabular-nums text-[#c2410c]">{{ r.month.fee | bs:2 }}</p></div>
+                        <div class="rounded-xl bg-base-200 p-2.5"><p class="text-xs text-base-content/50">Nos toca</p><p class="font-bold tabular-nums text-coral-ink">{{ r.month.fee | bs:2 }}</p></div>
                       </div>
                     </button>
                   </li>
@@ -353,7 +353,7 @@ const PAD = 6;
                 </div>
                 <div class="rounded-box border border-base-300 bg-base-100 p-5">
                   <p class="text-sm text-base-content/55">Nuestra comisión</p>
-                  <p class="mt-1 text-3xl font-extrabold tabular-nums text-[#c2410c]">{{ vTotals().fee | bs:2 }}</p>
+                  <p class="mt-1 text-3xl font-extrabold tabular-nums text-coral-ink">{{ vTotals().fee | bs:2 }}</p>
                 </div>
                 <div class="rounded-box bg-neutral p-5 text-neutral-content">
                   <p class="text-sm text-neutral-content/60">Les debemos a los comercios</p>
@@ -380,7 +380,7 @@ const PAD = 6;
                           </span>
                         </td>
                         <td class="text-right tabular-nums">{{ v.tot.gross | bs }} <span class="block text-xs text-base-content/40">{{ v.tot.count }} cartas</span></td>
-                        <td class="whitespace-nowrap text-right tabular-nums text-[#c2410c]">{{ v.tot.fee | bs:2 }} <span class="block text-xs text-base-content/40">{{ pct(v.rate) }}</span></td>
+                        <td class="whitespace-nowrap text-right tabular-nums text-coral-ink">{{ v.tot.fee | bs:2 }} <span class="block text-xs text-base-content/40">{{ pct(v.rate) }}</span></td>
                         <td class="text-right text-base font-extrabold tabular-nums">{{ v.tot.net | bs:2 }}</td>
                         <td class="max-w-56 text-sm wrap-anywhere">
                           @if (hasBank(v.t)) {
@@ -406,7 +406,7 @@ const PAD = 6;
                               }
                             </ul>
                             <div class="px-4 pb-3 text-right">
-                              <button type="button" class="text-sm font-semibold text-[#c2410c] hover:underline" (click)="openTenant(v.t.id)">Ver ficha del comercio →</button>
+                              <button type="button" class="text-sm font-semibold text-coral-ink hover:underline" (click)="openTenant(v.t.id)">Ver ficha del comercio →</button>
                             </div>
                           </td>
                         </tr>
@@ -446,7 +446,7 @@ const PAD = 6;
         <div class="shrink-0 space-y-6 p-6">
           <div class="grid grid-cols-2 gap-2">
             <div class="rounded-xl bg-base-200 p-3"><p class="text-xs text-base-content/50">Vendido este mes</p><p class="text-lg font-extrabold tabular-nums">{{ d.month.gross | bs }}</p></div>
-            <div class="rounded-xl bg-base-200 p-3"><p class="text-xs text-base-content/50">Nos toca este mes</p><p class="text-lg font-extrabold tabular-nums text-[#c2410c]">{{ d.month.fee | bs:2 }}</p></div>
+            <div class="rounded-xl bg-base-200 p-3"><p class="text-xs text-base-content/50">Nos toca este mes</p><p class="text-lg font-extrabold tabular-nums text-coral-ink">{{ d.month.fee | bs:2 }}</p></div>
             <div class="rounded-xl bg-base-200 p-3"><p class="text-xs text-base-content/50">Vendido histórico</p><p class="text-lg font-extrabold tabular-nums">{{ d.all.gross | bs }}</p></div>
             <div class="rounded-xl bg-base-200 p-3"><p class="text-xs text-base-content/50">Saldo vivo</p><p class="text-lg font-extrabold tabular-nums">{{ d.debt | bs }}</p></div>
           </div>
@@ -500,7 +500,7 @@ const PAD = 6;
           <section>
             <div class="flex items-center justify-between">
               <h4 class="font-bold">Últimos cobros</h4>
-              <button type="button" class="text-sm font-semibold text-[#c2410c] hover:underline" (click)="seeVentas(d.t.id)">Ver todos →</button>
+              <button type="button" class="text-sm font-semibold text-coral-ink hover:underline" (click)="seeVentas(d.t.id)">Ver todos →</button>
             </div>
             <ul class="mt-2 divide-y divide-base-200">
               @for (c of d.recent; track c.code) {
@@ -511,7 +511,7 @@ const PAD = 6;
                   </div>
                   <div class="text-right">
                     <p class="font-semibold tabular-nums">{{ c.value | bs }}</p>
-                    <p class="text-xs tabular-nums text-[#c2410c]">+{{ c.fee | bs:2 }}</p>
+                    <p class="text-xs tabular-nums text-coral-ink">+{{ c.fee | bs:2 }}</p>
                   </div>
                 </li>
               } @empty {

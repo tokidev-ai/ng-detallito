@@ -52,7 +52,7 @@ const PAD = 6;  // margen del gráfico, en % del viewBox, para que los puntos no
       <article class="reveal reveal-2 rounded-box border border-base-300 bg-base-100 p-5">
         <div class="flex items-center justify-between">
           <p class="text-sm text-base-content/55">Vendido este mes</p>
-          <span class="grid size-8 place-items-center rounded-xl bg-primary/10 text-[#c2410c]">
+          <span class="grid size-8 place-items-center rounded-xl bg-primary/10 text-coral-ink">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="size-4"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" stroke-linecap="round" stroke-linejoin="round"/></svg>
           </span>
         </div>

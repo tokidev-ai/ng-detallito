@@ -251,7 +251,7 @@ export class GiftcardArt {
             @if (p.business.terms) {
               <p class="mt-6 border-t border-base-200 pt-4 text-center text-xs text-base-content/50">{{ p.business.terms }}</p>
             }
-            <p class="mt-4 flex items-center justify-center gap-1.5 text-xs text-base-content/40">Hecho con <app-wordmark /></p>
+            <p class="mt-4 flex items-center justify-center gap-1.5 text-xs text-base-content/40">Hecho con <app-wordmark size="xs" /></p>
           </section>
         </main>
       </div>

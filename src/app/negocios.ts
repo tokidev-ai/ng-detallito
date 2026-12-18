@@ -34,7 +34,7 @@ const ORDENES: { id: Orden; label: string }[] = [
       <div class="pointer-events-none absolute -right-40 -top-20 size-[30rem] glow" style="--g: color-mix(in oklab, var(--color-primary) 15%, transparent)" aria-hidden="true"></div>
       <div class="relative mx-auto max-w-6xl px-4 py-12 text-center sm:px-6 lg:py-16">
         <h1 class="reveal text-3xl font-extrabold tracking-[-0.04em] text-balance sm:text-5xl">
-          Negocios que ya usan <span class="text-primary">GiftKBol</span>
+          Negocios que ya usan <span class="text-coral-ink">Gifka</span>
         </h1>
         <p class="reveal reveal-1 mx-auto mt-4 max-w-2xl text-lg text-base-content/65">
           Elige dónde regalar, nosotros hacemos el resto: pagas por QR y la gift card llega al instante.

@@ -42,7 +42,7 @@ import { Wordmark } from './brand';
 
           <p class="mt-7 border-t border-base-300 pt-5 text-sm text-base-content/50">
             ¿Todavía no tienes comercio?
-            <a routerLink="/onboarding" class="font-medium text-primary hover:underline">Crea el tuyo</a>
+            <a routerLink="/onboarding" class="font-medium text-coral-ink hover:underline">Crea el tuyo</a>
             — toma diez minutos.
           </p>
         </div>

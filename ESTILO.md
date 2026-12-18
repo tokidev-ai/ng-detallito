@@ -1,4 +1,4 @@
-# GiftKBol — Guía de estilos
+# Gifka — Guía de estilos
 
 Lo que fuimos decidiendo y por qué. Cada regla está acá porque algo falló antes sin ella.
 
@@ -6,30 +6,37 @@ Lo que fuimos decidiendo y por qué. Cada regla está acá porque algo falló an
 
 ## 1. Marca
 
-**GiftKBol.** Sin logo ni símbolo: la marca es la palabra, `Gift` en negro y `KBol` en
-naranja (`<app-wordmark>`). Un solo componente, sin archivos de imagen.
+**Gifka** (antes GiftKBol; rebrand dic. 2026 según `cambios/Identidad Visual - Gifka.pdf`).
+Imagotipo = isotipo (caja de regalo abierta en forma de G) + logotipo "Gifka" con el
+punto de la i y la k en coral. Los SVG salen vectoriales del PDF, no redibujados:
+`public/brand/logo.svg` (horizontal), `public/brand/isotipo.svg`, y el favicon es el
+isotipo sobre crema. `<app-wordmark size="xs|sm|lg">` pinta el horizontal.
+No rotar, deformar, recolorear ni separar sus partes (usos incorrectos del manual).
+
+Tono: cercano y respetuoso, directo, más serio que divertido.
 
 ---
 
 ## 2. Color
 
-Tema **claro**, en la línea de shadcn: escala de grises zinc, superficies blancas,
-bordes de 1px, radio 0.5rem y sombras apenas perceptibles.
+Paleta del manual: **coral `#F26A4B`**, ámbar `#F6B544`, **crema `#FFF9F5`**,
+violeta `#7156D9`, **azul marino `#252044`**.
 
 | Token | Valor | Para qué |
 |---|---|---|
 | `base-100` | `#ffffff` | tarjetas, inputs, barras |
-| `base-200` | `#fafafa` | fondo de página (zinc-50) |
-| `base-300` | `#e4e4e7` | bordes y separadores (zinc-200) |
-| `base-content` | `#09090b` | texto |
-| `primary` | `#ea580c` | acciones y acentos (orange-600) |
-| `secondary` | `#f4f4f5` | el botón secundario de shadcn |
-| `accent` | `#fff7ed` | fondos teñidos de naranja (orange-50) |
+| `base-200` | `#fff9f5` | fondo de página (crema) |
+| `base-300` | `#ece3dd` | bordes y separadores |
+| `base-content` | `#252044` | texto (marino) |
+| `primary` | `#f26a4b` | acciones y acentos (coral), texto marino encima |
+| `neutral` | `#252044` | bloques oscuros (bento, KPI estrella) |
+| `coral-ink` | `#c24a2e` | coral para **texto** sobre claro |
+| `amber`, `violet` | | acentos chicos (aurora, demo de colores) |
 
 Todo vive en **un bloque** al principio de `src/styles.css`. Los componentes usan solo
-tokens de daisyUI, así que cambiar la paleta no toca ninguna plantilla.
+tokens, así que cambiar la paleta no toca ninguna plantilla.
 
-### La regla del naranja
+### La regla del coral (antes naranja)
 
 **Un solo bloque naranja sólido por pantalla.** El resto del naranja va en detalles:
 el subrayado del titular, las cifras, los verificados.
@@ -77,6 +84,11 @@ Lo medido hasta ahora:
 | orange-800 al 75% | orange-50 | 4,06 | ✗ |
 | orange-800 pleno | orange-50 | 6,88 | ✓ |
 | `base-content` al 60% | blanco | 5,32 | ✓ |
+| coral `#F26A4B` | crema | 2,90 | ✗ |
+| blanco | coral | 3,03 | ✗ → botón con texto marino |
+| marino `#252044` | coral | 5,07 | ✓ |
+| coral-ink `#C24A2E` | crema | 4,67 | ✓ |
+| coral | marino | 5,07 | ✓ (acentos en bloques oscuros) |
 
 > **El naranja de marca no sirve para texto.** `primary` es para fondos de botón, donde
 > el texto va blanco encima. Para texto naranja sobre fondo claro se usa **orange-700**.
@@ -86,6 +98,11 @@ Lo medido hasta ahora:
 ---
 
 ## 4. Tipografía
+
+**Plus Jakarta Sans** (Google Fonts, 400–800) para todo. El manual nombra también
+Questrial, pero solo tiene peso 400 y nuestros titulares son extrabold: el negrita
+falso se ve mal, así que quedó afuera.
+
 
 - **Titulares:** `font-extrabold`, tracking cerrado (`-0.045em` en el h1, `-0.03em` en
   cifras) y altura de línea corta (`0.98`–`1.04`). El tracking cerrado es lo que más

@@ -342,7 +342,7 @@ import { Wordmark } from './brand';
         <div class="mx-auto flex max-w-6xl flex-col items-center gap-3 px-5 py-7 text-center @2xl:px-8">
           @if (b().terms) { <p class="max-w-2xl text-xs leading-relaxed text-base-content/50">{{ b().terms }}</p> }
           <p class="flex items-center gap-1.5 text-xs text-base-content/40">
-            Hecho con <app-wordmark />
+            Hecho con <app-wordmark size="xs" />
           </p>
         </div>
       </footer>
@@ -429,7 +429,7 @@ export class Storefront {
 
   /** ponytail: payload de demostración. El real lo arma la pasarela del banco. */
   readonly payQr = resource({
-    params: () => (this.step() === 3 ? `GIFTKBOL-DEMO|${this.b().slug}|${this.amount}|${this.payRef()}` : undefined),
+    params: () => (this.step() === 3 ? `GIFKA-DEMO|${this.b().slug}|${this.amount}|${this.payRef()}` : undefined),
     loader: ({ params }) => QRCode.toDataURL(params, { margin: 1, width: 320 }),
   });
 

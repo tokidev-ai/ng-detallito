@@ -44,11 +44,11 @@ const PITCH = [
 
           <h1 class="mt-2 max-w-3xl text-4xl font-semibold leading-[1.1] tracking-tight sm:text-5xl">
             Todavía no tienes un comercio.<br>
-            <span class="text-primary">Creemos el primero.</span>
+            <span class="text-coral-ink">Creemos el primero.</span>
           </h1>
 
           <p class="mt-5 max-w-2xl text-lg text-base-content/70">
-            GiftKBol le arma a tu negocio una página propia donde muestras tus productos
+            Gifka le arma a tu negocio una página propia donde muestras tus productos
             y vendes gift cards. Nosotros ponemos el cobro, la entrega y el canje.
           </p>
 

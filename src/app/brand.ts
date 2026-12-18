@@ -1,15 +1,11 @@
 import { Component, input } from '@angular/core';
 
-/** Sin símbolo: la marca es la palabra. */
+/** Imagotipo horizontal de Gifka (isotipo + logotipo), el SVG vectorial del manual de marca. */
 @Component({
   selector: 'app-wordmark',
-  template: `
-    <span class="inline-flex items-baseline font-semibold tracking-tight"
-          [class]="size() === 'lg' ? 'text-2xl' : 'text-lg'">
-      <span>Gift</span><span class="text-primary">KBol</span>
-    </span>
-  `,
+  template: `<img src="/brand/logo.svg" alt="Gifka" class="inline-block w-auto align-middle" [class]="h[size()]">`,
 })
 export class Wordmark {
-  readonly size = input<'sm' | 'lg'>('sm');
+  readonly size = input<'xs' | 'sm' | 'lg'>('sm');
+  protected readonly h = { xs: 'h-4', sm: 'h-8', lg: 'h-11' };
 }
