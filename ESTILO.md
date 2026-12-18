@@ -411,7 +411,7 @@ qué gana espanta a quien recién llega. Esa conversación va después.
 - Compra pública: solo campos conocidos, `to`/`from` ≤ 80, monto en `suggestedAmounts`.
 - Códigos `XXXX-XXXX` con `crypto.getRandomValues` (31^8): el código abre la página del
   regalo, así que no puede ser corto ni predecible.
-- `scripts/rules.test.mjs` prueba esos casos en el emulador (`npm run test:rules`, Java 21);
+- `scripts/rules.test.mjs` prueba esos casos en el emulador (`npm run test:rules`, Java 25);
   corre en CI antes de cada deploy. Regla nueva → caso nuevo ahí.
 - Hosting: nosniff, sin iframes ajenos (clickjacking), referrer acotado, cámara solo propia.
 
